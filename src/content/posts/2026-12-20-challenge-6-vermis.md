@@ -5,8 +5,6 @@ author: Admin
 tags:
   - challenge6
 ---
-Temat denna gång är den kusliga skräckboken "Vermis" där varje deltagare valde en sida att låta sig inspireras av.
-
-
+Temat denna gång är den kusliga skräckboken "Vermis". Boken är skriven som en rollspels-manual till ett spel som inte finns och har många läskiga illustrationer.  Varje deltagare valde en av dessa sidor att låta sig inspireras av.
 
 ![](https://hollow-press.net/cdn/shop/products/vermis1cover_450x450.png?v=1668513545)
