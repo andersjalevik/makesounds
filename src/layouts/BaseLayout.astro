@@ -1,9 +1,10 @@
 ---
 interface Props {
   title?: string;
+  noindex?: boolean;
 }
 
-const { title = 'make sounds' } = Astro.props;
+const { title = 'make sounds', noindex = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -12,6 +13,7 @@ const { title = 'make sounds' } = Astro.props;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="stylesheet" href="/styles/global.css" />
     <script is:inline src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
     <script is:inline>

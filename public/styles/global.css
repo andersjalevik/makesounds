@@ -715,3 +715,15 @@ main > p {
     padding: 1.25rem;
   }
 }
+
+.draft-badge {
+  display: inline-block;
+  padding: 0.15em 0.6em;
+  margin-bottom: 0.5em;
+  border: 1px dashed currentColor;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
