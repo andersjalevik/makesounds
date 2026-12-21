@@ -6,7 +6,7 @@ author: Oskar
 cover_image: /uploads/beast.jpg
 audio_file: /uploads/beast.mp3
 tags:
-  - "#challenge6"
+  - challenge6
 ---
 Tanken var först att försöka skapa något riktigt gritty med tunga skräniga gitarrer, men det visade sig dock vara knepigt när man inte kan spela gitarr och jag fick inga plugins att låta som jag ville. Valet gick då istället mot att göra något episkt, typ som en Final Fantasy-boss. Jag hittade ett roligt plugin där man kunde styra en kör att sjunga olika ord. Använde även BBC Orchestra till blåsinstrument och mitt favorit-reverb “Aberrant DSP Lair” fick jobba hårt.
 
