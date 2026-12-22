@@ -1,7 +1,7 @@
 ---
 title: "Challenge #6 Pontus: The Gods of Vermis"
 date: 2026-12-22T07:16:00.000+01:00
-draft: true
+draft: false
 author: Pontus
 cover_image: /uploads/the-gods-of-vermis.png
 audio_file: /uploads/the-gods-of-vermis.mp3
