@@ -1,7 +1,7 @@
 ---
 title: "Challenge #6 Anders: Stone Scholar"
 date: 2026-12-22T07:07:00.000+01:00
-draft: true
+draft: false
 author: Anders
 cover_image: /uploads/stonescholar.png
 audio_file: /uploads/stone_scholar.mp3
