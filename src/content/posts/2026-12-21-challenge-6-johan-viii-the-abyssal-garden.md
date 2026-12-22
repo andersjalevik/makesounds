@@ -1,7 +1,7 @@
 ---
 title: "Challenge #6 Johan: VIII. The Abyssal Garden"
 date: 2026-12-21T19:59:00.000+01:00
-draft: true
+draft: false
 author: Johan
 cover_image: /uploads/5fae075a-699e-4420-b8e7-e64a0d65b53b.jpeg
 audio_file: /uploads/viii-the-abyssal-garden.mp3
