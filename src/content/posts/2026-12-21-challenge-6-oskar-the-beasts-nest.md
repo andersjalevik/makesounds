@@ -1,7 +1,7 @@
 ---
 title: "Challenge #6 Oskar: The Beast's Nest"
 date: 2026-12-21T19:46:00.000+01:00
-draft: true
+draft: false
 author: Oskar
 cover_image: /uploads/beast.jpg
 audio_file: /uploads/beast.mp3
