@@ -1,7 +1,7 @@
 ---
 title: "Challenge #6 Ivan: Top of the lake"
 date: 2026-12-22T16:41:00.000+01:00
-draft: true
+draft: false
 author: Ivan
 cover_image: /uploads/dream.png
 audio_file: /uploads/top-of-the-lake-merged.mp3
